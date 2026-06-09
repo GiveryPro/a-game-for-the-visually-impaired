@@ -1,0 +1,11 @@
+{
+  "high_contrast": false,
+  "no_effects": false,
+  "large_ui": true,
+  "spatial_audio": true,
+  "vibration": true,
+  "shape_coding": true,
+  "adaptive_speed": true,
+  "voice_feedback": true,
+  "blind_mode": false
+}
